@@ -1,0 +1,67 @@
+body{
+    margin:0;
+    font-family: Arial;
+
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url("/bed_management_system/images/hospital.jpg");
+
+    background-size: cover;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.container{
+    background:lightblue;
+    backdrop-filter: blur(10px);
+    padding:30px;
+    width:320px;
+    border-radius:10px;
+    text-align:center;
+    color:white;
+}
+
+h2{
+    margin-bottom:20px;
+}
+
+.input-box{
+    display:flex;
+    align-items:center;
+    background:white;
+    border-radius:5px;
+    margin:10px 0;
+    padding:8px;
+}
+
+.input-box i{
+    margin-right:10px;
+    color:#2f6fb3;
+}
+
+.input-box input{
+    border:none;
+    outline:none;
+    width:100%;
+    padding:8px;
+}
+
+button{
+    width:100%;
+    padding:10px;
+    background:#2f6fb3;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    margin-top:10px;
+}
+
+button:hover{
+    background:#1e4f85;
+}
+
+a{
+    color:#fff;
+}

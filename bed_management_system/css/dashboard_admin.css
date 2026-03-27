@@ -1,0 +1,132 @@
+body{
+margin:0;
+font-family: Arial;
+
+background: linear-gradient(120deg, #0e51a4, #1e90ff);
+
+background-size: cover;
+background-position: center;
+}
+
+/* Sidebar */
+.sidebar{
+width:230px;
+height:100vh;
+background: rgba(0,0,0,0.6);
+backdrop-filter: blur(10px);
+position:fixed;
+color:white;
+}
+
+.sidebar h2{
+text-align:center;
+padding:20px;
+}
+
+.sidebar ul{
+list-style:none;
+padding:0;
+}
+
+.sidebar ul li{
+padding:15px;
+}
+
+.sidebar ul li a{
+color:white;
+text-decoration:none;
+display:block;
+}
+
+.sidebar ul li:hover{
+background: rgba(255,255,255,0.2);
+}
+
+/* Main */
+.main{
+margin-left:230px;
+padding:20px;
+color:white;
+}
+
+/* Header */
+.header{
+background: rgba(255,255,255,0.2);
+backdrop-filter: blur(10px);
+padding:15px;
+border-radius:10px;
+margin-bottom:20px;
+}
+
+/* Cards */
+.cards{
+display:flex;
+gap:20px;
+}
+
+.card{
+flex:1;
+background: rgba(255,255,255,0.2);
+backdrop-filter: blur(10px);
+padding:20px;
+border-radius:10px;
+text-align:center;
+box-shadow:0 0 15px rgba(0,0,0,0.3);
+}
+
+.card i{
+font-size:30px;
+margin-bottom:10px;
+}
+
+/* Table */
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+
+background: rgba(255,255,255,0.2);
+backdrop-filter: blur(10px);
+border-radius:10px;
+overflow:hidden;
+}
+
+table th{
+background: rgba(0,0,0,0.6);
+color:white;
+padding:10px;
+}
+
+table td{
+padding:10px;
+text-align:center;
+color:white;
+}
+
+table tr:hover{
+background: rgba(255,255,255,0.1);
+}
+
+/* Buttons */
+.edit{
+background:lightblue;
+color:white;
+padding:5px 10px;
+border-radius:5px;
+text-decoration:none;
+}
+
+.delete{
+background:#ef4444;
+color:white;
+padding:5px 10px;
+border-radius:5px;
+text-decoration:none;
+}
+.discharge{
+background:#22c55e;
+color:white;
+padding:6px 12px;
+border-radius:5px;
+text-decoration:none;
+}

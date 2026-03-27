@@ -1,0 +1,112 @@
+body{
+    margin:0;
+    font-family: Arial;
+
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+    url("/bed_management_system/images/hospital.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+/* Sidebar */
+.sidebar{
+    width:220px;
+    height:100vh;
+    background:#1e3a5f;
+    position:fixed;
+    color:white;
+}
+
+.sidebar h2{
+    text-align:center;
+    padding:20px;
+}
+
+.sidebar ul{
+    list-style:none;
+    padding:0;
+}
+
+.sidebar ul li{
+    padding:15px;
+    transition:0.3s;
+}
+
+.sidebar ul li:hover{
+    background:#2f6fb3;
+}
+
+.sidebar ul li a{
+    color:white;
+    text-decoration:none;
+}
+
+/* Main */
+.main{
+    margin-left:220px;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* Glass Form */
+.form-box{
+    background: lightblue;
+    backdrop-filter: blur(10px);
+    padding:35px;
+    width:420px;
+    border-radius:12px;
+    box-shadow:0 0 20px rgba(0,0,0,0.3);
+    color:white;
+}
+
+/* Heading */
+.form-box h1{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+/* Input Box with icon */
+.input-box{
+    display:flex;
+    align-items:center;
+    background:white;
+    border-radius:8px;
+    padding:8px;
+    margin:12px 0;
+}
+
+/* Icons */
+.input-box i{
+    margin-right:10px;
+    color:#2f6fb3;
+}
+
+/* Inputs */
+.input-box input,
+.input-box select{
+    border:none;
+    outline:none;
+    width:100%;
+    padding:8px;
+}
+
+/* Button */
+button{
+    width:100%;
+    padding:12px;
+    background:#2f6fb3;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#1e4f85;
+    transform:scale(1.05);
+}

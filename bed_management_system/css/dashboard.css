@@ -1,0 +1,114 @@
+body{
+margin:0;
+font-family:Arial;
+background:#f2f2f2;
+}
+
+/* Sidebar */
+
+.sidebar{
+width:220px;
+height:100vh;
+background:#0e51a4;
+position:fixed;
+color:white;
+}
+
+.sidebar h2{
+text-align:center;
+padding:20px;
+border-bottom:1px solid #ffffff40;
+}
+
+.sidebar ul{
+list-style:none;
+padding:0;
+margin:0;
+}
+
+.sidebar ul li{
+padding:15px;
+}
+
+.sidebar ul li a{
+color:white;
+text-decoration:none;
+display:block;
+}
+
+.sidebar ul li:hover{
+background:#083d82;
+}
+
+/* Main */
+
+.main{
+margin-left:220px;
+padding:20px;
+}
+
+/* Header */
+
+.header{
+background:white;
+padding:15px;
+box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Cards */
+
+.cards{
+display:flex;
+gap:20px;
+margin-top:20px;
+}
+
+.card{
+background:white;
+padding:20px;
+flex:1;
+text-align:center;
+border-radius:8px;
+box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+.card i{
+font-size:30px;
+color:#0e51a4;
+}
+
+.card a{
+display:block;
+margin-top:10px;
+color:#0e51a4;
+text-decoration:none;
+font-weight:bold;
+}
+
+/* Table */
+
+table{
+width:100%;
+margin-top:25px;
+border-collapse:collapse;
+background:white;
+border:1px solid #ff1212;
+}
+
+table th{
+background:#0e51a4;
+color:white;
+padding:12px;
+border:1px solid #0d0d0d;
+text-align:center;
+}
+
+table td{
+padding:10px;
+border:1px solid #000000;
+text-align:center;
+}
+
+table tr:hover{
+background:#970e0e;
+}

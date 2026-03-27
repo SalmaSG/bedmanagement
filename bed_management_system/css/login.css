@@ -1,0 +1,86 @@
+body{
+    margin:0;
+    font-family: Arial;
+
+    /* Background image */
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url("/bed_management_system/images/hospital.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+/* Main container */
+.container{
+    background:lightblue;
+    backdrop-filter: blur(10px);
+    padding:30px;
+    width:350px;
+    border-radius:10px;
+    text-align:center;
+    color:white;
+    box-shadow:0 0 20px rgba(0,0,0,0.3);
+}
+
+/* Heading */
+h2{
+    margin-bottom:20px;
+}
+
+/* Input box with icon */
+.input-box{
+    display:flex;
+    align-items:center;
+    background:white;
+    border-radius:8px;
+    padding:10px;
+    margin:12px 0;
+}
+
+/* Icons */
+.input-box i{
+    margin-right:10px;
+    color:#2f6fb3;
+}
+
+/* Inputs */
+.input-box input{
+    border:none;
+    outline:none;
+    width:100%;
+    padding:8px;
+}
+
+/* Button */
+button{
+    width:100%;
+    padding:12px;
+    background:#2f6fb3;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+/* Hover effect */
+button:hover{
+    background:#1e4f85;
+    transform:scale(1.05);
+}
+
+/* Link */
+a{
+    color:#fff;
+    text-decoration:none;
+}
+
+p{
+    margin-top:15px;
+}

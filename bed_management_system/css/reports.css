@@ -1,0 +1,91 @@
+body{
+margin:0;
+font-family:Arial;
+background:#f2f2f2;
+}
+
+/* Sidebar */
+
+.sidebar{
+width:220px;
+height:100vh;
+background:#1e3d59;
+position:fixed;
+color:white;
+}
+
+.sidebar h2{
+text-align:center;
+padding:20px;
+border-bottom:1px solid #444;
+}
+
+.sidebar ul{
+list-style:none;
+padding:0;
+}
+
+.sidebar ul li{
+padding:15px;
+}
+
+.sidebar ul li a{
+color:white;
+text-decoration:none;
+}
+
+.sidebar ul li:hover{
+background:#004ba7;
+}
+
+/* Main */
+
+.main{
+margin-left:220px;
+padding:40px;
+display:flex;
+justify-content:center;
+}
+
+/* Report Box */
+
+.report-box{
+background:white;
+padding:30px;
+width:750px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+.report-box h1{
+text-align:center;
+margin-bottom:20px;
+}
+
+/* Table */
+
+table{
+width:100%;
+border-collapse:collapse;
+}
+
+table th, table td{
+border:1px solid #ccc;
+padding:12px;
+text-align:center;
+}
+
+table th{
+background:#2d89ef;
+color:white;
+}
+
+.available{
+color:green;
+font-weight:bold;
+}
+
+.occupied{
+color:red;
+font-weight:bold;
+}
